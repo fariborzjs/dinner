@@ -3,6 +3,7 @@ const foods = [
   "قیمه",
   "ماکارونی",
   "پیتزا",
+  "کباب",
 ];
 
 const button = document.querySelector(".button");
